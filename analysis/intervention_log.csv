@@ -1,0 +1,3 @@
+run_id,action,reward
+run_017,params:steps-2,-0.97
+run_018,params:steps-2,-0.4954

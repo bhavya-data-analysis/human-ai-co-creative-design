@@ -1,0 +1,5 @@
+experiment_id,run_id,user_id,ranking_file,scorer_file,notes
+exp_001,run_017,u_001,outputs/run_017/rankings_u_001.csv,models/accept_scorer_u_001.joblib,baseline user on run_017
+exp_002,run_017,u_002,outputs/run_017/rankings_u_002.csv,models/accept_scorer_u_002.joblib,alternate user on same variants
+exp_003,run_018,u_001,outputs/run_018/rankings_u_001.csv,models/accept_scorer_u_001.joblib,post-intervention run
+exp_004,run_018,u_002,outputs/run_018/rankings_u_002.csv,models/accept_scorer_u_002.joblib,post-intervention run

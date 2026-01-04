@@ -1,0 +1,6 @@
+{
+  "clean_massing": 0.5,
+  "strong_volume_hierarchy": 0.5,
+  "object_composition": 0.5,
+  "too_facade_like": -0.5
+}

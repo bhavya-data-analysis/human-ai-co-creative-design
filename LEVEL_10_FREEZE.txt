@@ -1,0 +1,3 @@
+Levels 1–9 are complete and frozen.
+All results are reproducible from logged artifacts.
+No generation or learning logic is modified beyond this point.
