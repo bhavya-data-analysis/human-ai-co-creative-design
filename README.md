@@ -58,6 +58,26 @@ human-ai-co-creative-design/
 
 ---
 
+## ✅ What This Project Is
+
+- 🤝 A **human–AI co-creative system**
+- 🔁 A feedback → learning → adaptation loop
+- 🧩 A **systems design** project (not UI-driven)
+- 📦 Fully **reproducible** from logged artifacts
+
+---
+
+## ❌ What This Project Is Not
+
+- 🚫 Not an advice system  
+- 🚫 Not an end-user application  
+- 🚫 Not image-based learning  
+- 🚫 Not a single end-to-end model  
+- 🚫 Not a deployed dashboard  
+
+---
+
+
 ## 🏗️ System Levels (Explained)
 
 ### 🧱 Level 1 — Constraint-Based Generation
