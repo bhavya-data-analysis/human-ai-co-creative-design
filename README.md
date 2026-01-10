@@ -154,3 +154,7 @@ python scripts/run_rank.py --run_id run_018 --user_id u_001
 ```
 experiments/experiment_index.csv
 ```
+## Author
+**Bhavya Pandya**  
+LinkedIn: https://www.linkedin.com/in/bhavya-91p/
+
