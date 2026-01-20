@@ -16,48 +16,6 @@ Learning, ranking, and intervention reuse **structured human feedback** across r
 
 ---
 
-## 🗂️ Project Structure
-
-```
-human-ai-co-creative-design/
-│
-├── analysis/
-│ ├── rank_variants.py # Variant ranking using learned acceptance scorer
-│ ├── intervention.py # Bandit-style intervention logic (Level 8)
-│
-├── generation/
-│ └── generate_forms.py # Constraint-based architectural massing generation
-│
-├── memory/
-│ ├── preferences.json # Persistent preference memory (Level 5)
-│ ├── apply_preferences.py
-│ └── update_preferences.py
-│
-├── models/
-│ ├── accept_scorer_u_001.joblib
-│ └── accept_scorer_u_002.joblib
-│
-├── logs/
-│ ├── human_choices_u_001.csv # Human decisions (user 1)
-│ └── human_choices_u_002.csv # Human decisions (user 2)
-│
-├── outputs/
-│ ├── run_017/
-│ └── run_018/
-│
-├── scripts/
-│ └── run_rank.py # Reproducible CLI runner (Level 10)
-│
-├── experiments/
-│ └── experiment_index.csv # Indexed reproducible experiments
-│
-├── train_accept_scorer_cv.py # User-specific acceptance model training
-├── LEVEL_10_FREEZE.txt # Project freeze marker
-└── README.md
-```
-
----
-
 ## ✅ What This Project Is
 
 - 🤝 A **human–AI co-creative system**
@@ -142,6 +100,49 @@ All experiments are indexed and rerunnable via CLI.
 Any `(run, user)` pair can be reproduced deterministically.
 
 ---
+
+## 🗂️ Project Structure
+
+```
+human-ai-co-creative-design/
+│
+├── analysis/
+│ ├── rank_variants.py # Variant ranking using learned acceptance scorer
+│ ├── intervention.py # Bandit-style intervention logic (Level 8)
+│
+├── generation/
+│ └── generate_forms.py # Constraint-based architectural massing generation
+│
+├── memory/
+│ ├── preferences.json # Persistent preference memory (Level 5)
+│ ├── apply_preferences.py
+│ └── update_preferences.py
+│
+├── models/
+│ ├── accept_scorer_u_001.joblib
+│ └── accept_scorer_u_002.joblib
+│
+├── logs/
+│ ├── human_choices_u_001.csv # Human decisions (user 1)
+│ └── human_choices_u_002.csv # Human decisions (user 2)
+│
+├── outputs/
+│ ├── run_017/
+│ └── run_018/
+│
+├── scripts/
+│ └── run_rank.py # Reproducible CLI runner (Level 10)
+│
+├── experiments/
+│ └── experiment_index.csv # Indexed reproducible experiments
+│
+├── train_accept_scorer_cv.py # User-specific acceptance model training
+├── LEVEL_10_FREEZE.txt # Project freeze marker
+└── README.md
+```
+
+---
+
 
 ## ▶️ Reproducibility
 Re-run rankings for any run and any user:
